@@ -10,6 +10,10 @@ updates:
       prefix: "chore"
   - package-ecosystem: github-actions
     directory: "/"
+    groups:
+      apix-action:
+        patterns:
+          - "mongodb/apix-action*"
     schedule:
       interval: weekly
       day: tuesday
